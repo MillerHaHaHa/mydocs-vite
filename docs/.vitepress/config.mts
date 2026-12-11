@@ -35,6 +35,7 @@ export default defineConfig({
             { text: 'flash 固件大小优化', link: '/goke/common/flash固件大小优化' },
             { text: '设置登录密码', link: '/goke/common/设置登录密码' },
             { text: '低内存卡顿优化', link: '/goke/common/低内存卡顿优化' },
+            { text: 'ZRAM 启用与调优', link: '/goke/common/ZRAM启用与调优' },
           ]
         },
         {
@@ -47,6 +48,7 @@ export default defineConfig({
             { text: 'oneed_cgi 调试', link: '/goke/common/oneed_cgi调试' },
             { text: '常用开发工具', link: '/goke/common/常用开发工具' },
             { text: '常用命令与脚本', link: '/goke/common/常用命令与脚本' },
+            { text: 'buildroot 常用命令', link: '/goke/common/buildroot常用命令' },
           ]
         },
         {
@@ -72,6 +74,7 @@ export default defineConfig({
             { text: 'BlueZ 移植', link: '/goke/common/bluez移植' },
             { text: '快启 buildin 版本新增驱动', link: '/goke/common/快启buildin版本新增驱动' },
             { text: 'TFTP 烧录', link: '/goke/common/tftp烧录' },
+            { text: 'U-Boot TFTP 升级', link: '/goke/common/uboot tftp 升级' },
           ]
         },
         {
@@ -99,6 +102,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             { text: '7606V1 调整 Flash 分区', link: '/goke/7606v1/7606v1调整flash分区' },
+            { text: 'NAND U-Boot OTA 调试', link: '/goke/7606v1/7606v1 NAND U-Boot OTA调试' },
           ]
         },
         {

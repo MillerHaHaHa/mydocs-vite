@@ -32,7 +32,7 @@ features:
     link: /goke/v500/sdiowifi驱动适配
     linkText: 浏览 V500 文档
   - title: 🔧 7606V1 系列
-    details: 7606V1 平台的 Flash 分区调整及相关开发笔记。
+    details: 7606V1 平台的 Flash 分区调整、NAND U-Boot OTA 调试及相关开发笔记。
     link: /goke/7606v1/7606v1调整flash分区
     linkText: 浏览 7606V1 文档
   - title: 🔧 7206V1 系列
@@ -58,6 +58,7 @@ features:
 | [flash 块大小调整](./common/flash块大小调整.md) | Flash 块大小的修改方法 |
 | [flash 固件大小优化](./common/flash固件大小优化.md) | Flash 固件/可执行文件体积优化 |
 | [设置登录密码](./common/设置登录密码.md) | 设置和修改板端登录密码 |
+| [ZRAM 启用与调优](./common/ZRAM启用与调优.md) | 启用 ZRAM 交换内存并针对低内存设备调优 |
 
 ### 🔍 Common - 调试与工具
 
@@ -69,6 +70,7 @@ features:
 | [oneed_cgi 调试](./common/oneed_cgi调试.md) | oneed CGI 相关调试笔记 |
 | [常用开发工具](./common/常用开发工具.md) | 开发过程中常用的工具汇总 |
 | [常用命令与脚本](./common/常用命令与脚本.md) | 开发板常用命令与脚本速查 |
+| [buildroot 常用命令](./common/buildroot常用命令.md) | Buildroot 编译、打包与镜像生成常用命令 |
 
 ### 🔌 Common - 外设与驱动
 
@@ -90,6 +92,7 @@ features:
 | [BlueZ 移植](./common/bluez移植.md) | BlueZ 蓝牙协议栈的移植 |
 | [快启 buildin 版本新增驱动](./common/快启buildin版本新增驱动.md) | 快启版本中添加内置驱动 |
 | [TFTP 烧录](./common/tftp烧录.md) | 通过 TFTP 进行固件烧录 |
+| [U-Boot TFTP 升级](./common/uboot%20tftp%20升级.md) | 在 U-Boot 中通过 TFTP 下载并烧写固件 |
 
 ### 📋 Common - 其他
 
@@ -112,6 +115,7 @@ features:
 | 文档 | 说明 |
 |------|------|
 | [7606V1 调整 Flash 分区](./7606v1/7606v1调整flash分区.md) | 7606V1 平台的 Flash 分区调整方法 |
+| [NAND U-Boot OTA 调试](./7606v1/7606v1%20NAND%20U-Boot%20OTA调试.md) | 7606V1 平台 NAND U-Boot OTA 升级失败问题分析与修复 |
 
 ### 🔧 7206V1 系列
 
